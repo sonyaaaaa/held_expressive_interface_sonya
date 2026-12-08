@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Held</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="art" tabindex="0" aria-label="Interactive threads. Tap to create a knot, repeat to tighten it, hold and release to loosen it. Press Space for the same interaction at the centre."></canvas>
+  <main>
+    <figure>
+      <blockquote>“With this, the feeling of having in the middle of my body a ball of wool that quickly winds itself up, its innumerable threads pulling from the surface of my body to itself.”</blockquote>
+      <figcaption>— Franz Kafka, <cite>Diaries</cite> (1911), trans. Joseph Kresh, p. 131. <a href="https://www.nybooks.com/articles/2008/07/17/f-kafka-everyman/">Source</a><br>Sound: <a href="https://freesound.org/people/Kawgrim/sounds/584866/">Fabric Rustles</a> by Kawgrim (2021), <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+    </figure>
+    <p id="breathHint" aria-live="polite"></p>
+  </main>
+  <button id="soundToggle" type="button" aria-pressed="true">Sound on</button>
+  <audio id="threadSound" src="thread-rustle.wav" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
